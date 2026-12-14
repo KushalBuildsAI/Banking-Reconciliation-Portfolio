@@ -86,3 +86,25 @@ Scripts using `CREATE TABLE IF NOT EXISTS` do not refresh pre-existing tables. U
 ## What this demonstrates
 
 Practical SQL data preparation, record reconciliation, exception investigation, validation, business-impact reasoning and communication of limitations for entry-level data operations and financial data analysis work.
+
+
+
+## Power BI Dashboard
+
+An initial Power BI report built using cleaned transaction and
+settlement data imported from MySQL.
+
+The report includes:
+- Total transaction and settlement record counts
+- Unmatched transactions KPI
+- Unmatched transactions by transaction status
+- Settlement records by settlement status
+
+The analysis uses synthetic financial data.
+
+### Dashboard Preview
+
+![Banking Reconciliation Dashboard](POWER_BI/dashboard_preview.png)
+
+The editable Power BI report is available in the POWER_BI folder.
+Refreshing the report requires access to the underlying MySQL data source.
